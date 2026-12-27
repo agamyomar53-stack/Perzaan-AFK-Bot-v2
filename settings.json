@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
+    "ip": "ABOOIDD.aternos.me",
+    "port": 18035,
     "version": "1.21.1"
   },
   "position": {
